@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Administrators | Elia Medical Services</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="container"><span>✚ Compassionate care • Professional service</span><span>Website owner: Ssenyonjo Elia</span></div></div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">✚</span><span>ELIA MEDICAL SERVICES<small>Care • Dignity • Wellness</small></span></a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav class="nav-links" aria-label="Main navigation">
+<a class="" href="index.html">Home</a><a class="" href="about.html">About Us</a><a class="" href="contact.html">Contact Us</a><a class="active" href="administrators.html">Administrators</a><a class="nav-cta" href="contact.html#appointment">Request an appointment</a>
+</nav></div></header>
+<main><section class="page-hero"><div class="container"><div class="breadcrumb">HOME / ADMINISTRATORS</div><h1>Meet our administrators</h1><p>This page provides a space to introduce the people responsible for leadership and administration at Elia Medical Services. Replace the sample names, roles and biographies with approved information.</p></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">Our leadership</span><h2>The people supporting our mission</h2></div><div class="team-grid">
+<article class="team-card"><img src="admin1.png" alt="Placeholder for Administrator One photograph"><h3>Kasujja James</h3><div class="role">Medical Director</div></article>
+<article class="team-card"><img src="admin2.png" alt="Placeholder for Administrator Two photograph"><h3>Mugisha Oscar</h3><div class="role">Hospital Administrator</div></article>
+<article class="team-card"><img src="admin3.jpg" alt="Placeholder for Administrator Three photograph"><h3>Ssenyonjo Elia</h3><div class="role">Operations / Finance Administrator</div></article>
+</div></section></main>
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="brand" href="index.html" style="color:white"><span class="brand-mark">✚</span><span>ELIA MEDICAL SERVICES<small style="color:#b8c9d7">Care • Dignity • Wellness</small></span></a><p style="margin-top:18px">A welcoming healthcare organization committed to respectful, patient-centred care. Replace the sample contact details with the hospital's verified information before publishing.</p></div>
+<div><h3>Quick links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="administrators.html">Administrators</a></div></div>
+</div><div class="footer-bottom"><span>© <span class="year">2026</span> Elia Medical Services. All rights reserved.</span><span>Registration No: <strong>BAIT/26W/U/A1205</strong></span></div></div></footer><script>
+// Mobile navigation menu
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+if (toggle && nav) {
+  toggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+}
+
+// Demonstration contact form behaviour
+// This displays an on-page confirmation only; it does not send an email.
+document.querySelectorAll('form[data-demo-form]').forEach(form => {
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const feedback = form.querySelector('.form-feedback');
+    if (feedback) {
+      feedback.textContent = 'Thank you. Your enquiry has been recorded for this demonstration. Connect a server-side form service to receive it by email.';
+    }
+    form.reset();
+  });
+});
+</script>
+</body></html>

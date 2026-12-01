@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact Us | Elia Medical Services</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><div class="container"><span>✚ Compassionate care • Professional service</span><span>Website owner: Ssenyonjo Elia</span></div></div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">✚</span><span>ELIA MEDICAL SERVICES<small>Care • Dignity • Wellness</small></span></a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav class="nav-links" aria-label="Main navigation">
+<a class="" href="index.html">Home</a><a class="" href="about.html">About Us</a><a class="active" href="contact.html">Contact Us</a><a class="" href="administrators.html">Administrators</a><a class="nav-cta" href="contact.html#appointment">Request an appointment</a>
+</nav></div></header>
+<main><section class="page-hero"><div class="container"><div class="breadcrumb">HOME / CONTACT US</div><h1>We are here to listen.</h1><p>Use the details and forms below to contact Elia Medical Services. Replace all bracketed sample details with verified information before the website goes live.</p></div></section>
+<section class="section"><div class="container form-layout"><aside class="contact-details"><div class="contact-card"><h3>Contact information</h3><div class="detail-row"><div class="icon-box">⌖</div><div><strong>Visit us</strong><p>Mengo-Rubaga Nabunnya Road</p></div></div><div class="detail-row"><div class="icon-box">☎</div><div><strong>Call us</strong><p>+256 748965774/+256 74942397</p></div></div><div class="detail-row"><div class="icon-box">✉</div><div><strong>Email us</strong><p>eliamedics7@gmail.com</p></div></div><div class="detail-row"><div class="icon-box">◷</div><div><strong>Opening hours</strong><p>24/7</p></div></div></div><div class="notice">For a medical emergency, contact your local emergency service or go to the nearest appropriate emergency facility. This website form is not an emergency response channel.</div></aside>
+<div class="form-card" id="appointment"><span class="eyebrow">Send us a message</span><h2>Enquiry & appointment request</h2><p>Complete the form and our team can follow up once the website is connected to an official email or booking system.</p><form data-demo-form><div class="form-grid"><div class="field"><label for="name">Full name</label><input id="name" name="name" required placeholder="Your full name"></div><div class="field"><label for="phone">Telephone number</label><input id="phone" name="phone" type="tel" required placeholder="+256 ..."></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div><div class="field"><label for="reason">Reason for contact</label><select id="reason" name="reason"><option>General enquiry</option><option>Appointment request</option><option>Service information</option><option>Feedback or complaint</option></select></div><div class="field full"><label for="date">Preferred appointment date (if applicable)</label><input id="date" name="date" type="date"></div><div class="field full"><label for="message">Your message</label><textarea id="message" name="message" required placeholder="Please do not include sensitive medical information in this general enquiry form."></textarea></div><div class="field full"><button class="btn btn-primary" type="submit">Submit enquiry ↗</button><p class="form-feedback muted-small" aria-live="polite"></p></div></div></form><p class="form-note">Demonstration only: this form does not transmit or store submissions until a backend service is connected.</p></div></div></section></main>
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="brand" href="index.html" style="color:white"><span class="brand-mark">✚</span><span>ELIA MEDICAL SERVICES<small style="color:#b8c9d7">Care • Dignity • Wellness</small></span></a><p style="margin-top:18px">A welcoming healthcare organization committed to respectful, patient-centred care. Replace the sample contact details with the hospital's verified information before publishing.</p></div>
+<div><h3>Quick links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="administrators.html">Administrators</a></div></div>
+</div><div class="footer-bottom"><span>© <span class="year">2026</span> Elia Medical Services. All rights reserved.</span><span>Registration No: <strong>BAIT/26W/U/A1205</strong></span></div></div></footer><script>
+// Mobile navigation menu
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+if (toggle && nav) {
+  toggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+}
+
+// Demonstration contact form behaviour
+// This displays an on-page confirmation only; it does not send an email.
+document.querySelectorAll('form[data-demo-form]').forEach(form => {
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const feedback = form.querySelector('.form-feedback');
+    if (feedback) {
+      feedback.textContent = 'Thank you. Your enquiry has been recorded for this demonstration. Connect a server-side form service to receive it by email.';
+    }
+    form.reset();
+  });
+});
+</script>
+</body></html>
